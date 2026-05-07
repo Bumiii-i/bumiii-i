@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CyberIoT Solutions - Landing Page</title>
+    <!-- Menggunakan Bootstrap 5.3.3 CDN sesuai instruksi -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Animasi CSS */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 2s forwards;
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .hover-scale:hover {
+            transform: scale(1.1);
+            transition: transform 0.3s;
+        }
+        
+        /* Tambahan styling */
+        .hero {
+            background-color: #333;
+            color: #fff;
+            padding: 100px 0;
+        }
+        .pricing-plan {
+            transition: transform 0.2s ease-in-out;
+        }
+        .pricing-plan:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar Tambahan (Modifikasi) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">CyberIoT Solutions</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonial</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero text-center">
+        <div class="container fade-in-up">
+            <h1>Selamat Datang di CyberIoT Solutions</h1>
+            <p class="lead">Kami memberikan layanan keamanan sistem dan integrasi perangkat cerdas untuk kebutuhan Anda</p>
+            <a href="#services" class="btn btn-primary btn-lg">Pelajari Lebih Lanjut</a>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="services" class="container mt-5">
+        <h2 class="text-center mb-4">Layanan Kami</h2>
+        <div class="row">
+            <div class="col-md-4 fade-in-up">
+                <div class="card hover-scale">
+                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="Kriptografi">
+                    <div class="card-body">
+                        <h5 class="card-title">Kriptografi Khusus</h5>
+                        <p class="card-text">Pengembangan algoritma cipher substitusi kustom untuk mengamankan data sensitif Anda.</p>
+                        <a href="#" class="btn btn-primary">Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-in-up">
+                <div class="card hover-scale">
+                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="Reverse Engineering">
+                    <div class="card-body">
+                        <h5 class="card-title">Analisis Sistem</h5>
+                        <p class="card-text">Layanan reverse engineering untuk audit keamanan aplikasi dan dekompilasi binary.</p>
+                        <a href="#" class="btn btn-primary">Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-in-up">
+                <div class="card hover-scale">
+                    <img src="https://via.placeholder.com/150" class="card-img-top" alt="Smart Device">
+                    <div class="card-body">
+                        <h5 class="card-title">Sistem Smart Lock</h5>
+                        <p class="card-text">Simulasi dan implementasi perangkat keras MicroPython dengan kontrol servo dan sensor.</p>
+                        <a href="#" class="btn btn-primary">Detail</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section id="testimonials" class="container mt-5">
+        <h2 class="text-center mb-4">Testimoni Pengguna</h2>
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="d-flex justify-content-center">
+                        <div class="card" style="width: 18rem;">
+                            <img src="https://via.placeholder.com/150" class="card-img-top" alt="Testimonial 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Budi</h5>
+                                <p class="card-text">Sistem smart door lock yang dibuat sangat responsif dan mudah diintegrasikan!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-center">
+                        <div class="card" style="width: 18rem;">
+                            <img src="https://via.placeholder.com/150" class="card-img-top" alt="Testimonial 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Siti</h5>
+                                <p class="card-text">Aplikasi web yang diamankan dengan cipher khusus sangat membantu project saya.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-center">
+                        <div class="card" style="width: 18rem;">
+                            <img src="https://via.placeholder.com/150" class="card-img-top" alt="Testimonial 3">
+                            <div class="card-body">
+                                <h5 class="card-title">Andi</h5>
+                                <p class="card-text">Sangat merekomendasikan layanan database dan optimasi SQL dari tim ini!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Pricing Plan -->
+    <section id="pricing" class="container mt-5 mb-5">
+        <h2 class="text-center mb-4">Pricing Plan</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card pricing-plan text-center fade-in-up">
+                    <div class="card-header bg-primary text-white">
+                        Paket Basic (Mahasiswa)
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Rp 150.000/bulan</h5>
+                        <ul class="list-unstyled">
+                            <li>Akses API Dasar</li>
+                            <li>Simulasi Wokwi</li>
+                            <li>Dukungan Email</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Pilih Paket</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card pricing-plan text-center fade-in-up">
+                    <div class="card-header bg-success text-white">
+                        Paket Premium (Pro)
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Rp 450.000/bulan</h5>
+                        <ul class="list-unstyled">
+                            <li>Audit Keamanan Web</li>
+                            <li>Integrasi Flask & SQL</li>
+                            <li>Dukungan Prioritas</li>
+                        </ul>
+                        <a href="#" class="btn btn-success">Pilih Paket</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card pricing-plan text-center fade-in-up">
+                    <div class="card-header bg-warning text-dark">
+                        Paket Enterprise
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Kustom</h5>
+                        <ul class="list-unstyled">
+                            <li>Reverse Engineering Penuh</li>
+                            <li>Arsitektur Client-Server</li>
+                            <li>Dukungan 24/7</li>
+                        </ul>
+                        <a href="#" class="btn btn-warning">Hubungi Kami</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center p-3 mt-5">
+        <p>&copy; 2026 CyberIoT Solutions. All rights reserved. | <a href="#" class="text-light">Privacy Policy</a></p>
+        <div>
+            <a href="#" class="text-light mx-2">GitHub</a>
+            <a href="#" class="text-light mx-2">LinkedIn</a>
+            <a href="#" class="text-light mx-2">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
